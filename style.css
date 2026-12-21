@@ -6,7 +6,6 @@ body {
   color: #242124;
   line-height: 1.6;
 }
-
 #header {
   background-color: #b84a39;
   color: #fffaf2;
@@ -14,43 +13,36 @@ body {
   padding: 36px 20px;
   border-bottom: 5px solid #23395d;
 }
-
 #header h1 {
   margin: 0 0 8px 0;
   font-size: 38px;
   letter-spacing: 2px;
 }
-
 #header p {
   margin: 0;
   font-size: 16px;
   font-family: Arial, Helvetica, sans-serif;
 }
-
 #nav {
   background-color: #23395d;
   text-align: center;
   padding: 12px 10px;
   font-family: Arial, Helvetica, sans-serif;
 }
-
 #nav a {
   color: #fffaf2;
   text-decoration: none;
   margin: 0 14px;
   font-weight: bold;
 }
-
 #nav a:hover {
   color: #f4b942;
   text-decoration: underline;
 }
-
 #container {
   width: 86%;
   margin: 30px auto;
 }
-
 .section {
   background-color: #ffffff;
   border: 1px solid #e6d5c3;
@@ -58,22 +50,18 @@ body {
   padding: 24px 26px;
   margin-bottom: 26px;
 }
-
 .section h2 {
   margin-top: 0;
   color: #23395d;
   border-bottom: 2px solid #f2e4d5;
   padding-bottom: 6px;
 }
-
 .intro-note {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   color: #5c534d;
   margin-top: 0;
 }
-
-/* Beginner card layout using inline-block (no Flexbox or Grid) */
 .card {
   display: inline-block;
   vertical-align: top;
@@ -85,7 +73,6 @@ body {
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
 }
-
 .swatch {
   padding: 26px 12px;
   text-align: center;
@@ -94,60 +81,50 @@ body {
   margin-bottom: 12px;
   border: 1px solid #cbb59f;
 }
-
 .swatch-blue {
   background-color: #dce9f5;
   color: #1d3b5c;
 }
-
 .swatch-sand {
   background-color: #f3e4c8;
   color: #5c4318;
 }
-
 .swatch-indigo {
   background-color: #2e4469;
   color: #f7f9fc;
 }
-
 .swatch-rust {
   background-color: #c95b46;
   color: #fff9f5;
 }
-
 .card h3 {
   margin: 0 0 6px 0;
   font-family: Georgia, "Times New Roman", serif;
   color: #23395d;
   font-size: 20px;
 }
-
 .fabric {
   margin: 0 0 8px 0;
   font-size: 13px;
   font-weight: bold;
   color: #b84a39;
 }
-
 .details {
   margin: 0 0 12px 0;
   font-size: 14px;
   color: #3a3532;
 }
-
 .price {
   margin: 0 0 4px 0;
   font-size: 17px;
   font-weight: bold;
   color: #1f5c4c;
 }
-
 .meta {
   margin: 0;
   font-size: 13px;
   color: #6b615b;
 }
-
 .buy-btn {
   display: inline-block;
   margin-top: 12px;
@@ -159,28 +136,23 @@ body {
   font-weight: bold;
   border: 2px solid #23395d;
 }
-
 .buy-btn:hover {
   background-color: #b84a39;
   border-color: #b84a39;
   color: #ffffff;
   text-decoration: underline;
 }
-
 ul {
   padding-left: 22px;
 }
-
 li {
   margin-bottom: 8px;
 }
-
 label {
   font-weight: bold;
   font-family: Arial, Helvetica, sans-serif;
   color: #23395d;
 }
-
 input[type="text"],
 textarea {
   width: 96%;
@@ -191,7 +163,6 @@ textarea {
   font-size: 14px;
   margin-top: 4px;
 }
-
 #submit-btn {
   background-color: #b84a39;
   color: #fffaf2;
@@ -202,11 +173,9 @@ textarea {
   font-weight: bold;
   cursor: pointer;
 }
-
 #submit-btn:hover {
   background-color: #23395d;
 }
-
 #footer {
   background-color: #23395d;
   color: #fffaf2;
